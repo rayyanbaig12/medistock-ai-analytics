@@ -1,4 +1,17 @@
-# MediStock RBAC Setup
+# MediStock AI Analytics Engine 🩺📦
+
+A high-performance machine learning analytics pipeline designed to evaluate stock velocity, predict impending stock-outs, and monitor supply chains for large-scale clinical operations.
+
+## 🛠️ Architecture & System Core
+- **Engine Core:** Python, Scikit-Learn, Pandas (Data transformations and rolling sequence matrices).
+- **Service Layer:** FastAPI (Asynchronous, low-latency prediction serving nodes).
+- **Data Ingestion:** PostgreSQL utilizing composite query index maps.
+
+## ⚙️ Features
+- **Time-Series Demand Prediction:** Multi-variate regressions predicting asset exhaustion bounds.
+- **Safety Stock Auto-Calibrator:** Real-time buffer adjustments incorporating vendor lead-time metrics.
+- **Dockerized Sandbox:** Isolated production runtimes with secure execution bounds.
+
 
 This project now uses credential-based authentication with role-based access control for two roles:
 
